@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!--
+  Asterya Labs stüdyo sayfası (GitHub Pages: asteryalabs.github.io).
+  Kişisel adını, telefonunu, adresini bu sayfaya koyma.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asterya Labs</title>
+<meta name="description" content="Small, focused apps that save time: sleep &amp; heart-rate tracking, sports club management and maintenance reports.">
+<link rel="icon" href="logo.png">
+<style>
+  :root { --navy:#1F2A6B; --navy-dark:#18215A; --lilac:#8E97CF; --gold:#F2C46D; --paper:#F4F5FA; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--navy); background:var(--paper); line-height:1.55; }
+  header { background:var(--navy); color:#fff; padding:56px 24px 64px; }
+  .wrap { max-width:880px; margin:0 auto; }
+  .brand { display:flex; align-items:center; gap:18px; }
+  .brand svg { width:72px; height:72px; border-radius:18px; flex:none; }
+  h1 { margin:0; font-size:2rem; letter-spacing:.01em; }
+  .tagline { margin:22px 0 0; font-size:1.15rem; color:#DDE0F5; max-width:620px; }
+  .lang { float:right; background:none; border:1px solid var(--lilac); color:#fff; border-radius:999px; padding:4px 14px; cursor:pointer; font:inherit; font-size:.85rem; }
+  main { padding:40px 24px 24px; }
+  h2 { font-size:1.2rem; margin:0 0 16px; }
+  .apps { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .app { background:#fff; border-radius:16px; padding:20px; border:1px solid #E1E4F2; }
+  .app h3 { margin:0 0 6px; font-size:1.05rem; }
+  .app p { margin:0 0 12px; color:#4A5290; font-size:.95rem; }
+  .badge { display:inline-block; font-size:.78rem; font-weight:600; padding:3px 10px; border-radius:999px; background:#FBF1DC; color:#7A5A12; }
+  .contact { margin-top:40px; background:#fff; border-radius:16px; padding:20px; border:1px solid #E1E4F2; }
+  .contact a { color:var(--navy); font-weight:600; }
+  footer { padding:24px; text-align:center; font-size:.85rem; color:#6B72A8; }
+  [data-lang="tr"] .en, [data-lang="en"] .tr { display:none; }
+</style>
+</head>
+<body data-lang="en">
+<header>
+  <div class="wrap">
+    <button class="lang" id="lang" type="button" aria-label="Switch language">TR</button>
+    <div class="brand">
+      <svg viewBox="0 0 512 512" aria-hidden="true">
+        <rect width="512" height="512" fill="#1F2A6B"/>
+        <polyline points="142 354 224 234 344 318" fill="none" stroke="#8E97CF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+        <polyline points="224 234 362 172" fill="none" stroke="#8E97CF" stroke-width="14" stroke-linecap="round"/>
+        <circle cx="142" cy="354" r="30" fill="#fff"/><circle cx="224" cy="234" r="24" fill="#fff"/><circle cx="344" cy="318" r="34" fill="#fff"/>
+        <path d="M362 122 Q370 164 412 172 Q370 180 362 222 Q354 180 312 172 Q354 164 362 122 Z" fill="#F2C46D"/>
+      </svg>
+      <h1>Asterya Labs</h1>
+    </div>
+    <p class="tagline">
+      <span class="en">Small, focused apps that save time: sleep &amp; heart-rate tracking, sports club management and automated transformer maintenance reports.</span>
+      <span class="tr">Zaman kazandıran sade uygulamalar: uyku ve nabız takibi, spor kulübü yönetimi ve otomatik trafo bakım raporları.</span>
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2><span class="en">Apps</span><span class="tr">Uygulamalar</span></h2>
+  <div class="apps">
+    <article class="app">
+      <h3>Snoresis</h3>
+      <p class="en">Sleep and heart-rate tracking with a wearable sensor: snoring, breathing pauses and SpO₂ trends.</p>
+      <p class="tr">Giyilebilir sensörle uyku ve nabız takibi: horlama, solunum duraklamaları ve SpO₂ eğilimleri.</p>
+      <span class="badge"><span class="en">Coming soon</span><span class="tr">Yakında</span></span>
+    </article>
+    <article class="app">
+      <h3>CoachNest</h3>
+      <p class="en">All-in-one app for sports clubs: attendance by branch, messaging with athletes and parents, equipment tracking, club calendar and a public club page.</p>
+      <p class="tr">Spor kulüpleri için hepsi bir arada: branşa göre yoklama, sporcu ve velilerle mesajlaşma, ekipman takibi, kulüp takvimi ve tanıtım sayfası.</p>
+      <span class="badge"><span class="en">Coming soon</span><span class="tr">Yakında</span></span>
+    </article>
+    <article class="app">
+      <!-- UYGULAMA_ADI: trafo bakım uygulamasının adı belli olunca başlığı değiştir -->
+      <h3><span class="en">Transformer Maintenance Reports</span><span class="tr">Trafo Bakım Raporları</span></h3>
+      <p class="en">Automates routine maintenance of electrical transformers: field checklists, measurements and ready-to-send reports.</p>
+      <p class="tr">Elektrik trafolarının periyodik bakımını otomatikleştirir: saha kontrol listeleri, ölçümler ve gönderime hazır raporlar.</p>
+      <span class="badge"><span class="en">Coming soon</span><span class="tr">Yakında</span></span>
+    </article>
+  </div>
+
+  <section class="contact">
+    <h2><span class="en">Support</span><span class="tr">Destek</span></h2>
+    <p>
+      <span class="en">Questions or feedback? Write to</span>
+      <span class="tr">Soru ya da geri bildirim için:</span>
+      <a href="mailto:snoresis.app@gmail.com">snoresis.app@gmail.com</a>
+    </p>
+  </section>
+</main>
+
+<footer>© <span id="yil">2026</span> Asterya Labs</footer>
+
+<script>
+  document.getElementById("yil").textContent = new Date().getFullYear();
+  const btn = document.getElementById("lang");
+  const set = (l) => { document.body.dataset.lang = l; document.documentElement.lang = l; btn.textContent = l === "en" ? "TR" : "EN"; };
+  if ((navigator.language || "").toLowerCase().startsWith("tr")) set("tr");
+  btn.addEventListener("click", () => set(document.body.dataset.lang === "en" ? "tr" : "en"));
+</script>
+</body>
+</html>
